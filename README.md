@@ -86,7 +86,7 @@ O projeto tem escopo descritivo e não treina nem avalia modelos de machine lear
 - **README.md** — Documentação do projeto.
 - **marketing_campaign.csv** — Base original (separador de tabulação; 2.240 × 29).
 - **Saída gerada pela execução:** marketing_campaign_tratado.csv (2.240 × 27), exportado sem sobrescrever o arquivo original.
-- **Notebook:** adicione aqui o arquivo .ipynb ou o link compartilhável do Google Colab.
+- **Notebook:** MVP_Gabriel_Afonso_Customer_Personality_Analysis_(40530010055_20260_02).ipynb / https://github.com/GabrielAfonso22/mvp_customer_analysis/blob/main/MVP_Gabriel_Afonso_Customer_Personality_Analysis_(40530010055_20260_02).ipynb
 
 ---
 
